@@ -5,6 +5,7 @@ public class Utils {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
         int c = a + b;
+        int d = c + a + b;
         System.out.printf("New class created");
     }
 }
